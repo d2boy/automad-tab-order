@@ -1,0 +1,20 @@
+{
+	"name": "d2boy/dashboard-tab-order",
+	"description": "Automad dashboard extension: reorder the page editor tabs (Settings, Content, Customizations, Files) by drag and drop.",
+	"type": "automad-package",
+	"license": "MIT",
+	"keywords": [
+		"automad",
+		"dashboard",
+		"tabs"
+	],
+	"require": {
+		"php": ">=8.2",
+		"automad/package-installer": ">=1.1-stable"
+	},
+	"autoload": {
+		"files": [
+			"init.php"
+		]
+	}
+}
