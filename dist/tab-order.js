@@ -211,7 +211,10 @@
 				</am-modal-footer>
 			</am-modal-dialog>
 		`;
-		switcher.appendChild(modal);
+		// Не внутрь строки вкладок: она прилипает к верху (position: sticky;
+		// z-index: 50) и создаёт свой слой, из-за чего окно оказывается
+		// под другими элементами. В корне панели работает z-index окна.
+		(document.querySelector('am-root') || document.body).appendChild(modal);
 
 		const holder = modal.querySelector('.am-tab-order__tree');
 		let tree = null;
